@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstraNova Maps</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="maps.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Exo+2:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav>
+            <a class="header-button" href="news.html">News</a>
+            <a class="header-button active" href="maps.html">Map</a>
+        </nav>
+        <a class="logo" href="index.html">
+            <img src="./Media/logo.png" alt="logo">
+        </a>
+        <nav>
+            <a class="header-button" href="profiles.html">Profiles</a>
+            <a class="header-button" href="quiz.html">Visa</a>
+            <button class="NavbarToggle" aria-label="Toggle navigation">
+                <span class="NavbarToggleIcon"></span>
+            </button>
+        </nav>
+        <div class="DropdownMenu">
+            <ul class="DropdownLinks">
+                <li><a href="news.html" class="DropdownLink">News</a></li>
+                <li><a href="maps.html" class="DropdownLink">Maps</a></li>
+                <li><a href="profiles.html" class="DropdownLink">Profiles</a></li>
+                <li><a href="quiz.html" class="DropdownLink">Visa</a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <div class="map-container">
+            <img src="Media/Map.webp" alt="Map">
+          
+            <div class="hotspot" style="top: 40%; left: 52%;" data-text="Põhitase – turvalised elamiskvartalid"></div>
+            <div class="hotspot" style="top: 58%; left: 46%;" data-text="Inseneride tsoon – angaarid ja energiajaamad"></div>
+            <div class="hotspot" style="top: 68%; left: 52%;" data-text="Turuplatoo – kaubanduskeskus ja must turg"></div>
+            <div class="hotspot" style="top: 69%; left: 56%;" data-text="Varjutsoon – keelatud ala, ebastabiilsed süsteemid"></div>
+          </div>
+
+        <div id="infoModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modal-title"></h2>
+                <p id="modal-text"></p>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+    <script src="maps.js"></script>
+
+</body>
+
+</html>
